@@ -4,7 +4,7 @@ from datetime import timedelta
 import dj_database_url
 from dotenv import load_dotenv
 from django.conf.global_settings import DEBUG
-from django.conf.global_settings import valueError
+from django.conf.global_settings import ValueError
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 load_dotenv(BASE_DIR / ".env")
@@ -14,7 +14,7 @@ if not SECRET_KEY:
       if DEBUG:
            SECRET_KEY = "dev-only-change-me"
       else:
-           raise valueError("SECRET_KEY environment value is not set")
+           raise ValueError("SECRET_KEY environment value is not set")
 ALLOWED_HOSTS = [h.strip() for h in os.getenv("ALLOWED_HOSTS", "127.0.0.1,localhost").split(",")]
 
 INSTALLED_APPS = [
