@@ -47,9 +47,17 @@ TEMPLATES = [{
 WSGI_APPLICATION = "config.wsgi.application"
 DATABASE_URL = os.getenv("DATABASE_URL")
 if DATABASE_URL:
-    DATABASES = {"default": dj_database_url.parse(DATABASE_URL, conn_max_age=600)}
+    DATABASES = {
+         "default": dj_database_url.parse(DATABASE_URL, conn_max_age=600)}
 else:
-    DATABASES = {"default": {"ENGINE": "django.db.backends.sqlite3", "NAME": BASE_DIR / "db.sqlite3"}}
+    DATABASES = {
+         "default": {"ENGINE": "django.db.backends.postgresql", 
+                     "NAME": "stockflow-inventory-project-1",
+                     "username" : "postgres",
+                     "password": "BJza9ghLKxBD0A5P3HoNYK4ypTKs6xHo",
+                      "HOST" : "localhost",
+                      "PORT" :"5432"
+                     }}
 
 AUTH_PASSWORD_VALIDATORS = [
     {"NAME": "django.contrib.auth.password_validation.UserAttributeSimilarityValidator"},
