@@ -51,7 +51,8 @@ if DATABASE_URL:
          "default": dj_database_url.parse(DATABASE_URL, conn_max_age=600)}
 else:
     DATABASES = {
-         "default": {"ENGINE": "django.db.backends.postgresql", 
+         "default": {
+              "ENGINE": "django.db.backends.postgresql", 
                      "NAME": "stockflow-inventory-project-1",
                      "username" : "postgres",
                      "password": "BJza9ghLKxBD0A5P3HoNYK4ypTKs6xHo",
