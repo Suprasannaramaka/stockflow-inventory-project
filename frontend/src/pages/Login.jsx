@@ -25,7 +25,6 @@ export default function Login() {
     <label>Username<input name="username" value={form.username} onChange={change} required /></label>
     {registerMode && <label>Email<input type="email" name="email" value={form.email} onChange={change} required /></label>}
     <label>Password<input type="password" name="password" value={form.password} onChange={change} minLength="8" required /></label>
-    {error && <p className="error">{error}</p>}
     <button className="primary full">{registerMode ? "Register" : "Sign in"}</button>
     <button type="button" className="link-button" onClick={() => setRegisterMode(!registerMode)}>{registerMode ? "Already registered? Sign in" : "New here? Create an account"}</button>
   </form></div>;
