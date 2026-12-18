@@ -24,6 +24,6 @@ export default function Dashboard() {
     <section className="panel">
       <div className="panel-heading"><div><h2>Low-stock alerts</h2><p className="muted">Products that reached their reorder level.</p></div><Link to="/products">View all products →</Link></div>
   {low.length ? <div className="table-wrap"><table><thead><tr><th>SKU</th><th>Product</th><th>Available</th><th>Reorder level</th></tr></thead><tbody>
-  {low.slice(0, 8) .map(p => <tr key={p.id}><td>{p.sku}</td><td>{p.name}</td><td><span className="pill warning">{p.quantity}</span></td><td>{p.reorder_level}</td></tr>)}</tbody></table></div> : <p className="empty">No low-stock products. Nice work!</p>}
-    </section></>;
+  {low.slice(0, 8).map(p => <tr key={p.id}><td>{p.sku}</td><td>{p.name}</td><td><span className="pill warning">{p.quantity}</span></td><td>{p.reorder_level}</td></tr>)}</tbody></table></div> : <p className="empty">No low-stock products. Nice work!</p>}
+  </section></>;
 }
