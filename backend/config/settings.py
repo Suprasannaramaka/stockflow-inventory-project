@@ -16,7 +16,7 @@ if not SECRET_KEY:
            SECRET_KEY = "dev-only-change-me"
       else:
            raise ValueError("SECRET_KEY environment value is not set")
-ALLOWED_HOSTS = [h.strip() for h in os.getenv("ALLOWED_HOSTS", "127.0.0.1,localhost").split(",")]
+ALLOWED_HOSTS = [h.strip() for h in os.getenv("ALLOWED_HOSTS", "127.0.0.1,localhost , stockflow-inventory-project-1.onrender.com").split(",")]
 
 INSTALLED_APPS = [
     "django.contrib.admin", "django.contrib.auth", "django.contrib.contenttypes",
