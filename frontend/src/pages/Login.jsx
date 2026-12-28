@@ -18,11 +18,7 @@ export default function Login() {
     } catch (err) {
       setError(err.response?.data?.detail || JSON.stringify(err.response?.data) || "Unable to authenticate.");
     }
-    try
-    {
-      
-    }
-     catch (err) {
+    finally {
   console.error("Status:", err.response?.status);
   console.error("Response:", err.response?.data);
 
