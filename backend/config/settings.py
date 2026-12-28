@@ -75,7 +75,7 @@ DEFAULT_AUTO_FIELD = "django.db.models.BigAutoField"
 
 CORS_ALLOWED_ORIGINS = os.getenv( "http://localhost:5173" , "https://stockflow-inventory-project-silk.vercel.app").split(",")
 CSRF_TRUSTED_ORIGINS = os.getenv(
-    "http://localhost:5173" , "https://stockflow-inventory-project-q8lz1u0np.vercel.app"
+    "http://localhost:5173" , "https://stockflow-inventory-project-silk.vercel.app"
 ).split(",")
 REST_FRAMEWORK = {
     "DEFAULT_AUTHENTICATION_CLASSES": (
