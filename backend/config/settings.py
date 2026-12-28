@@ -73,7 +73,7 @@ USE_TZ = True
 STATIC_URL = "static/"
 DEFAULT_AUTO_FIELD = "django.db.models.BigAutoField"
 
-CORS_ALLOWED_ORIGINS = os.getenv( "http://localhost:5173" , "https://stockflow-inventory-project-q8lz1u0np.vercel.app").split(",")
+CORS_ALLOWED_ORIGINS = os.getenv( "http://localhost:5173" , "https://vercel.com/ramakasuprasannas-projects/stockflow-inventory-project").split(",")
 CSRF_TRUSTED_ORIGINS = os.getenv(
     "http://localhost:5173" , "https://stockflow-inventory-project-q8lz1u0np.vercel.app"
 ).split(",")
