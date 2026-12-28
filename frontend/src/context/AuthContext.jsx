@@ -13,7 +13,7 @@ export function AuthProvider({ children }) {
     localStorage.setItem("username", username);
     setUser(username);
   }
-  const register = async(username, email, password) => {
+  const register = async (username, email, password) => {
     await api.post("/auth/register/", { username, email, password });
     await login(username, password);
   }
