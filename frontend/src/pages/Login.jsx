@@ -18,7 +18,21 @@ export default function Login() {
     } catch (err) {
       setError(err.response?.data?.detail || JSON.stringify(err.response?.data) || "Unable to authenticate.");
     }
+    try
+    {
+      
+    }
+     catch (err) {
+  console.error("Status:", err.response?.status);
+  console.error("Response:", err.response?.data);
+
+  setError(
+    JSON.stringify(err.response?.data) ||
+    "Unable to authenticate."
+  );
+}
   }
+
   return <div className="auth-page"><form className="auth-card" onSubmit={submit}>
     <div className="brand">▦ StockFlow</div><h1>{registerMode ? "Create your account" : "Welcome back"}</h1>
     <p className="muted">Manage products, stock and suppliers in one place.</p>
