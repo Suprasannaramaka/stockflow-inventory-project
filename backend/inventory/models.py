@@ -1,4 +1,4 @@
-from django.conf import settings
+from django.conf import Settings
 from django.db import models
 from django.core.validators import MinValueValidator
 
@@ -42,7 +42,7 @@ class StockMovement(models.Model):
     movement_type = models.CharField(max_length=3, choices=MOVEMENT_CHOICES)
     quantity = models.PositiveIntegerField(validators=[MinValueValidator(1)])
     note = models.CharField(max_length=255, blank=True)
-    created_by = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.PROTECT)
+    created_by = models.ForeignKey(Settings.AUTH_USER_MODEL, on_delete=models.PROTECT)
     created_at = models.DateTimeField(auto_now_add=True)
     class Meta:
         ordering = ["-created_at"]
